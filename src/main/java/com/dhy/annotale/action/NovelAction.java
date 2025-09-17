@@ -1,9 +1,9 @@
-package com.dhy.demo.action;
+package com.dhy.annotale.action;
 
-import com.dhy.demo.*;
-import com.dhy.demo.manager.CodeCacheManager;
-import com.dhy.demo.manager.NovelToolWindowManager;
-import com.dhy.demo.manager.NovelSettingsManager;
+import com.dhy.annotale.*;
+import com.dhy.annotale.manager.CodeCacheManager;
+import com.dhy.annotale.manager.NovelToolWindowManager;
+import com.dhy.annotale.manager.NovelSettingsManager;
 import com.intellij.openapi.actionSystem.AnAction;
 import com.intellij.openapi.actionSystem.AnActionEvent;
 import com.intellij.openapi.actionSystem.CommonDataKeys;

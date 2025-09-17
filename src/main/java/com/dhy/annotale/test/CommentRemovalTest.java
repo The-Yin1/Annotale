@@ -1,6 +1,6 @@
-package com.dhy.demo.test;
+package com.dhy.annotale.test;
 
-import com.dhy.demo.NovelService;
+import com.dhy.annotale.NovelService;
 
 /**
  * 注释删除功能测试类

@@ -1,8 +1,8 @@
-package com.dhy.demo.action;
+package com.dhy.annotale.action;
 
-import com.dhy.demo.manager.NovelPaginationManager;
-import com.dhy.demo.NovelToolWindow;
-import com.dhy.demo.manager.NovelToolWindowManager;
+import com.dhy.annotale.manager.NovelPaginationManager;
+import com.dhy.annotale.NovelToolWindow;
+import com.dhy.annotale.manager.NovelToolWindowManager;
 import com.intellij.openapi.actionSystem.AnAction;
 import com.intellij.openapi.actionSystem.AnActionEvent;
 import com.intellij.openapi.project.Project;

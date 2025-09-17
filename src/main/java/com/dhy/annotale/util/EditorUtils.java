@@ -1,6 +1,6 @@
-package com.dhy.demo.util;
+package com.dhy.annotale.util;
 
-import com.dhy.demo.manager.CodeCacheManager;
+import com.dhy.annotale.manager.CodeCacheManager;
 import com.intellij.openapi.editor.Editor;
 import com.intellij.openapi.project.Project;
 import com.intellij.openapi.vfs.VirtualFile;

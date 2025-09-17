@@ -1,4 +1,4 @@
-package com.dhy.demo.test;
+package com.dhy.annotale.test;
 
 import com.intellij.openapi.project.Project;
 import com.intellij.openapi.ui.Messages;

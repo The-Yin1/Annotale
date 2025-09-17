@@ -1,6 +1,6 @@
-package com.dhy.demo.manager;
+package com.dhy.annotale.manager;
 
-import com.dhy.demo.NovelService;
+import com.dhy.annotale.NovelService;
 import com.intellij.openapi.components.PersistentStateComponent;
 import com.intellij.openapi.components.State;
 import com.intellij.openapi.components.Storage;

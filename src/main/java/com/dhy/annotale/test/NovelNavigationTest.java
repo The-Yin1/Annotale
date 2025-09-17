@@ -1,9 +1,9 @@
-package com.dhy.demo.test;
+package com.dhy.annotale.test;
 
-import com.dhy.demo.NovelToolWindow;
-import com.dhy.demo.manager.NovelPaginationManager;
-import com.dhy.demo.manager.NovelToolWindowManager;
-import com.dhy.demo.util.EditorUtils;
+import com.dhy.annotale.NovelToolWindow;
+import com.dhy.annotale.manager.NovelPaginationManager;
+import com.dhy.annotale.manager.NovelToolWindowManager;
+import com.dhy.annotale.util.EditorUtils;
 import com.intellij.openapi.project.Project;
 import com.intellij.openapi.ui.Messages;
 

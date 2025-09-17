@@ -1,9 +1,9 @@
-package com.dhy.demo;
+package com.dhy.annotale;
 
-import com.dhy.demo.manager.NovelPaginationManager;
-import com.dhy.demo.util.CommentUtils;
-import com.dhy.demo.util.EditorUtils;
-import com.dhy.demo.util.FileEncodingUtils;
+import com.dhy.annotale.manager.NovelPaginationManager;
+import com.dhy.annotale.util.CommentUtils;
+import com.dhy.annotale.util.EditorUtils;
+import com.dhy.annotale.util.FileEncodingUtils;
 import com.intellij.openapi.project.Project;
 import com.intellij.openapi.ui.DialogWrapper;
 import com.intellij.openapi.ui.Messages;

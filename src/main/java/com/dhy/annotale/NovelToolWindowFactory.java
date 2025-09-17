@@ -1,6 +1,6 @@
-package com.dhy.demo;
+package com.dhy.annotale;
 
-import com.dhy.demo.manager.NovelToolWindowManager;
+import com.dhy.annotale.manager.NovelToolWindowManager;
 import com.intellij.openapi.project.Project;
 import com.intellij.openapi.wm.ToolWindow;
 import com.intellij.openapi.wm.ToolWindowFactory;

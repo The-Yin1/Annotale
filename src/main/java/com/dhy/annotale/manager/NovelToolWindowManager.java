@@ -1,6 +1,6 @@
-package com.dhy.demo.manager;
+package com.dhy.annotale.manager;
 
-import com.dhy.demo.NovelToolWindow;
+import com.dhy.annotale.NovelToolWindow;
 import com.intellij.openapi.project.Project;
 import java.util.concurrent.ConcurrentHashMap;
 

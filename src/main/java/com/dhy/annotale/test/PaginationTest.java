@@ -1,6 +1,6 @@
-package com.dhy.demo.test;
+package com.dhy.annotale.test;
 
-import com.dhy.demo.manager.NovelPaginationManager;
+import com.dhy.annotale.manager.NovelPaginationManager;
 
 import java.util.ArrayList;
 import java.util.List;

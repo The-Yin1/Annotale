@@ -1,4 +1,4 @@
-package com.dhy.demo.util;
+package com.dhy.annotale.util;
 
 import java.io.*;
 import java.nio.charset.Charset;

@@ -1,4 +1,4 @@
-package com.dhy.demo.manager;
+package com.dhy.annotale.manager;
 
 import com.intellij.openapi.components.PersistentStateComponent;
 import com.intellij.openapi.components.State;

@@ -1,20 +1,22 @@
-package com.dhy.demo.action;
+package com.dhy.annotale.action;
 
-import com.dhy.demo.manager.CodeCacheManager;
+import com.dhy.annotale.manager.CodeCacheManager;
 import com.intellij.openapi.actionSystem.AnAction;
 import com.intellij.openapi.actionSystem.AnActionEvent;
 import com.intellij.openapi.actionSystem.CommonDataKeys;
 import com.intellij.openapi.editor.Editor;
 import com.intellij.openapi.project.Project;
 import com.intellij.openapi.vfs.VirtualFile;
+import com.intellij.openapi.command.WriteCommandAction;
+import com.intellij.openapi.editor.Document;
 
 /**
- * 备份原代码Action
+ * 恢复原代码Action
  */
-public class BackupCodeAction extends AnAction {
+public class RestoreCodeAction extends AnAction {
     
-    public BackupCodeAction() {
-        super("备份原代码", "备份当前文件的原始代码", null);
+    public RestoreCodeAction() {
+        super("恢复原代码", "恢复文件到原始状态", null);
     }
     
     @Override
@@ -37,31 +39,31 @@ public class BackupCodeAction extends AnAction {
             return;
         }
         
-        // 获取当前文件内容
-        String currentCode = editor.getDocument().getText();
-        if (currentCode == null || currentCode.trim().isEmpty()) {
-//            Messages.showInfoMessage("文件内容为空，无法备份", "提示");
+        // 检查是否有缓存的原始代码
+        CodeCacheManager cacheManager = CodeCacheManager.getInstance(project);
+        if (!cacheManager.hasOriginalCode(virtualFile.getPath())) {
+//            Messages.showInfoMessage("没有找到该文件的原始代码缓存", "提示");
             return;
         }
         
-        // 备份代码到缓存
+        // 获取原始代码
+        String originalCode = cacheManager.getOriginalCode(virtualFile.getPath());
+        if (originalCode == null || originalCode.isEmpty()) {
+//            Messages.showInfoMessage("原始代码为空", "提示");
+            return;
+        }
+        
+        // 恢复代码
         try {
-            CodeCacheManager cacheManager = CodeCacheManager.getInstance(project);
-            String filePath = virtualFile.getPath();
+            Document document = editor.getDocument();
+            WriteCommandAction.runWriteCommandAction(project, () -> {
+                document.setText(originalCode);
+            });
             
-            // 检查是否已经有备份
-            if (cacheManager.hasOriginalCode(filePath)) {
-                // 更新现有备份
-                cacheManager.cacheOriginalCode(filePath, currentCode);
-//                Messages.showInfoMessage("已更新文件的原代码备份", "备份成功");
-            } else {
-                // 创建新备份
-                cacheManager.cacheOriginalCode(filePath, currentCode);
-//                Messages.showInfoMessage("已成功备份文件的原代码", "备份成功");
-            }
+//            Messages.showInfoMessage("代码已恢复到原始状态", "成功");
             
         } catch (Exception ex) {
-//            Messages.showErrorDialog("备份代码时发生错误: " + ex.getMessage(), "错误");
+//            Messages.showErrorDialog("恢复代码时发生错误: " + ex.getMessage(), "错误");
             ex.printStackTrace();
         }
     }
@@ -75,11 +77,11 @@ public class BackupCodeAction extends AnAction {
         // 只有在有项目、编辑器和文件时才启用
         boolean enabled = project != null && editor != null && virtualFile != null;
         
-        // 检查文件是否有内容
+        // 如果有缓存管理器，检查是否有原始代码缓存
         if (enabled) {
             try {
-                String currentCode = editor.getDocument().getText();
-                enabled = currentCode != null && !currentCode.trim().isEmpty();
+                CodeCacheManager cacheManager = CodeCacheManager.getInstance(project);
+                enabled = cacheManager.hasOriginalCode(virtualFile.getPath());
             } catch (Exception ex) {
                 enabled = false;
             }

@@ -1,8 +1,8 @@
-package com.dhy.demo;
+package com.dhy.annotale;
 
-import com.dhy.demo.manager.NovelPaginationManager;
-import com.dhy.demo.util.CommentUtils;
-import com.dhy.demo.util.FileEncodingUtils;
+import com.dhy.annotale.manager.NovelPaginationManager;
+import com.dhy.annotale.util.CommentUtils;
+import com.dhy.annotale.util.FileEncodingUtils;
 
 import java.io.*;
 import java.nio.charset.StandardCharsets;

@@ -1,21 +1,54 @@
 <!-- Plugin Configuration File. Read more: https://plugins.jetbrains.com/docs/intellij/plugin-configuration-file.html -->
 <idea-plugin>
     <!-- Unique identifier of the plugin. It should be FQN. It cannot be changed between the plugin versions. -->
-    <id>com.dhy.demo</id>
+    <id>com.dhy.annotale</id>
 
     <!-- Public plugin name should be written in Title Case.
          Guidelines: https://plugins.jetbrains.com/docs/marketplace/plugin-overview-page.html#plugin-name -->
-    <name>Demo</name>
+    <name>Annotale</name>
+
+    <version>1.0.0</version>
 
     <!-- A displayed Vendor name or Organization ID displayed on the Plugins Page. -->
-    <vendor email="1245482212@qq.com" url="https://www.yourcompany.com">令尹</vendor>
+    <vendor email="dc1245482212@outlook.com" url="https://github.com/The-Yin1/Annotale.git">令尹</vendor>
 
     <!-- Description of the plugin displayed on the Plugin Page and IDE Plugin Manager.
          Simple HTML elements (text formatting, paragraphs, and lists) can be added inside of <![CDATA[ ]]> tag.
          Guidelines: https://plugins.jetbrains.com/docs/marketplace/plugin-overview-page.html#plugin-description -->
     <description><![CDATA[
-    哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈哈吧
-  ]]></description>
+        <p><b>Novel Annotation Viewer</b></p>
+
+        <p>本插件可以让你在代码中以注解的形式阅读小说内容。</p>
+
+        <ul>
+            <li>支持将小说文本变成注解插入到代码中</li>
+            <li>支持自定义小说来源</li>
+            <li>轻量、易用，不影响正常编码体验</li>
+            <li>希望大家多多支持，帮忙点点github的star</li>
+        </ul>
+
+        <p><b>GitHub 项目地址：</b><br/>
+        <a href="https://github.com/The-Yin1/Annotale.git">
+            https://github.com/The-Yin1/Annotale.git
+        </a></p>
+
+        <hr/>
+
+        <p><b>Novel Annotation Viewer</b></p>
+
+        <p>This plugin allows you to read novel content directly inside your code as annotations.</p>
+
+        <ul>
+            <li>Render novel text as annotations</li>
+            <li>Support custom novel sources</li>
+            <li>Lightweight and easy to use, without affecting coding</li>
+        </ul>
+
+        <p><b>GitHub Repository:</b><br/>
+        <a href="https://github.com/The-Yin1/Annotale.git">
+            https://github.com/The-Yin1/Annotale.git
+        </a></p>
+    ]]></description>
 
     <!-- Product and plugin compatibility requirements.
          Read more: https://plugins.jetbrains.com/docs/intellij/plugin-compatibility.html -->
@@ -30,53 +63,53 @@
                    secondary="true" 
                    icon="/META-INF/pluginIcon.svg" 
                    anchor="right"
-                   factoryClass="com.dhy.demo.NovelToolWindowFactory"/>
+                   factoryClass="com.dhy.annotale.NovelToolWindowFactory"/>
 
         <!-- Project Services -->
-        <projectService serviceImplementation="com.dhy.demo.manager.NovelSettingsManager"/>
-        <projectService serviceImplementation="com.dhy.demo.manager.CodeCacheManager"/>
+        <projectService serviceImplementation="com.dhy.annotale.manager.NovelSettingsManager"/>
+        <projectService serviceImplementation="com.dhy.annotale.manager.CodeCacheManager"/>
     </extensions>
 
     <actions>
 
         <!--展示图标-->
 
-        <action id="novel" class="com.dhy.demo.action.NovelAction" text="小说" description="this is novel plugin"
+        <action id="novel" class="com.dhy.annotale.action.NovelAction" text="小说" description="this is novel plugin"
                 icon="/META-INF/pluginIcon.svg">
             <add-to-group group-id="ToolWindowsGroup" anchor="last"/>
         </action>
         
         <!-- 上一页快捷键 -->
         <action id="novel.previous.page" 
-                class="com.dhy.demo.action.NovelNavigationActions$PreviousPageAction"
+                class="com.dhy.annotale.action.NovelNavigationActions$PreviousPageAction"
                 text="上一页" 
                 description="小说注释上一页">
         </action>
         
         <!-- 下一页快捷键 -->
         <action id="novel.next.page" 
-                class="com.dhy.demo.action.NovelNavigationActions$NextPageAction"
+                class="com.dhy.annotale.action.NovelNavigationActions$NextPageAction"
                 text="下一页" 
                 description="小说注释下一页">
         </action>
         
         <!-- 跳转页面快捷键 -->
         <action id="novel.jump.page" 
-                class="com.dhy.demo.action.NovelNavigationActions$JumpPageAction"
+                class="com.dhy.annotale.action.NovelNavigationActions$JumpPageAction"
                 text="跳转页面" 
                 description="小说注释跳转页面">
         </action>
         
         <!-- 恢复原代码快捷键 -->
         <action id="novel.restore.code" 
-                class="com.dhy.demo.action.RestoreCodeAction"
+                class="com.dhy.annotale.action.RestoreCodeAction"
                 text="恢复原代码" 
                 description="恢复文件到原始状态">
         </action>
         
         <!-- 备份原代码快捷键 -->
         <action id="novel.backup.code" 
-                class="com.dhy.demo.action.BackupCodeAction"
+                class="com.dhy.annotale.action.BackupCodeAction"
                 text="备份原代码" 
                 description="备份当前文件的原始代码">
         </action>

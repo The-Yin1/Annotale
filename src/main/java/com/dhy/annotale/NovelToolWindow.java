@@ -1,13 +1,13 @@
-package com.dhy.demo;
+package com.dhy.annotale;
 
 
-import com.dhy.demo.manager.CodeCacheManager;
-import com.dhy.demo.manager.NovelPaginationManager;
-import com.dhy.demo.manager.NovelSettingsManager;
-import com.dhy.demo.test.ClassBasedCommentsTest;
-import com.dhy.demo.test.NovelNavigationTest;
-import com.dhy.demo.util.CommentUtils;
-import com.dhy.demo.util.EditorUtils;
+import com.dhy.annotale.manager.CodeCacheManager;
+import com.dhy.annotale.manager.NovelPaginationManager;
+import com.dhy.annotale.manager.NovelSettingsManager;
+import com.dhy.annotale.test.ClassBasedCommentsTest;
+import com.dhy.annotale.test.NovelNavigationTest;
+import com.dhy.annotale.util.CommentUtils;
+import com.dhy.annotale.util.EditorUtils;
 import com.intellij.openapi.command.WriteCommandAction;
 import com.intellij.openapi.editor.Document;
 import com.intellij.openapi.editor.Editor;

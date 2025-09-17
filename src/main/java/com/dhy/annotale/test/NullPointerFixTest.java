@@ -1,4 +1,4 @@
-package com.dhy.demo.test;
+package com.dhy.annotale.test;
 
 public class NullPointerFixTest {
     
