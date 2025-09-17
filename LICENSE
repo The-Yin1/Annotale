@@ -1,0 +1,56 @@
+GNU GENERAL PUBLIC LICENSE
+Version 3, 29 June 2007
+
+Copyright (C) 2007 Free Software Foundation, Inc. <https://fsf.org/>
+Everyone is permitted to copy and distribute verbatim copies
+of this license document, but changing it is not allowed.
+
+---
+
+# GNU GPLv3 + Non-Commercial Additional Terms
+# GNU GPLv3 + 禁止商用附加条款
+
+## English
+
+This project is licensed under the GNU General Public License v3 (GPLv3),
+with the following additional restriction:
+
+**Additional Term – Non-Commercial Use Only**
+
+You may not use this project, in whole or in part, for any commercial purposes
+without the explicit written permission of the original author.
+Commercial purposes include but are not limited to:
+- Selling or reselling the project or its derivatives;
+- Using the project in a paid product or service;
+- Incorporating the project into systems, platforms, or solutions offered for profit.
+
+All other terms and conditions of the GNU GPLv3 remain in full effect.
+
+Full GPLv3 license text: https://www.gnu.org/licenses/gpl-3.0.en.html
+
+
+## 中文
+
+本项目在 GNU 通用公共许可证第 3 版（GPLv3）下授权，
+但附加以下限制：
+
+**附加条款 – 仅限非商业使用**
+
+未经原作者的书面许可，您不得将本项目的全部或部分用于任何商业用途。
+商业用途包括但不限于：
+- 出售或转售本项目及其衍生作品；
+- 将本项目用于收费产品或服务；
+- 将本项目嵌入任何以盈利为目的的系统、平台或解决方案中。
+
+GPLv3 的其他条款仍然完全有效。
+
+完整的 GPLv3 协议文本请参考：
+https://www.gnu.org/licenses/gpl-3.0.html
+
+---
+
+# Summary / 总结
+
+- 本项目源代码基于 **GPLv3** 开源；
+- **附加限制：禁止商用**，否则需获得作者书面授权；
+- 非商业用途（学习、研究、开源二创）完全自由。
